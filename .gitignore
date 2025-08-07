@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/settings.json.user
+.idea/
+*.swp
+*.swo
+*~
+
+# Arduino
+*.hex
+*.bin
+*.elf
+*.map
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp_*
+temp_*
+.tmp/
+
+# Archive/Backup
+archive/
+backup/
+old/
+*.bak
+*.backup
+
+# Content uploads (keep structure, ignore content)
+Python_GUI/content/*/images/
+Python_GUI/content/*/videos/
+!Python_GUI/content/*/config.json
